@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Estudo de CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Estudo de CSS</h1>
+        <nav>
+            <ul>
+                <li><a href="#cascata">Regra da Cascata</a></li>
+                <li><a href="#especificidade">Especificidade</a></li>
+                <li><a href="#combinacao">Combinação de Seletores</a></li>
+                <li><a href="#pseudoclasses">Pseudo-classes</a></li>
+                <li><a href="#inlineblock"> Inline v.s Block</a></li>
+                <li><a href="#exemplos">Exemplos</a></li>
+                <li><a href="#MPB">Margin, Padding e Border</a></li>
+                <li><a href="#boxsizing">Box-sizing</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main>
+        
+        <section id="cascata">
+            <h2>Regra da Cascata</h2>
+            <p>A cascata no CSS define qual estilo será aplicado quando existe mais de uma regra para o mesmo elemento. 
+            O navegador leva em conta: a origem do estilo, a importância (!important), a especificidade e a ordem em que o código aparece.</p>
+        </section>
+
+        <section id="especificidade">
+            <h2>Especificidade</h2>
+            <p>Especificidade é o peso que cada seletor tem. Quando dois seletores conflitarem, o mais específico vence.</p>
+            <ul>
+                <li>Seletor de tag: menos específico (ex: p, h1)</li>
+                <li>Seletor de classe: mais específico que tag (ex: .titulo)</li>
+                <li>Seletor de id: mais específico ainda (ex: #principal)</li>
+            </ul>
+        </section>
+
+        <section id="combinacao">
+            <h2>Combinação de Seletores</h2>
+            <p>Podemos juntar seletores para ser mais preciso:</p>
+            <ul>
+                <li><strong>.primeiro h1</strong>: pega qualquer h1 que esteja dentro da classe "primeiro".</li>
+                <li><strong>.primeiro > h1</strong>: pega somente o h1 que é filho direto da classe "primeiro".</li>
+                <li><strong>.primeiro h1 + h1</strong>: pega o h1 que vem logo depois de outro h1 dentro da classe "primeiro".</li>
+            </ul>
+        </section>
+
+        <section id="pseudoclasses">
+            <h2>Pseudo-classes</h2>
+            <ul>
+                <li><strong>:first-child</strong> → seleciona o primeiro filho.</li>
+                <li><strong>:last-child</strong> → seleciona o último filho.</li>
+                <li><strong>:nth-child(n)</strong> → seleciona o filho número “n”.</li>
+                <li><strong>:nth-of-type(n)</strong> → seleciona o filho número “n” de um certo tipo de tag.</li>
+            </ul>
+        </section>
+
+        <section id="inlineblock">
+            <h2>Inline v.s Block</h2>
+            <p><strong>Inline</strong>: fica na mesma linha que outros (ex: a, strong, em). Não permite largura/altura, mas aceita padding e margin lateral.</p>
+            <p><strong>Block</strong>: ocupa toda a linha (ex: div, p, h1). Permite usar largura, altura, margin e padding.</p>
+        </section>
+
+        <section id="exemplos">
+            <h2>Exemplos de elementos Inline e Block</h2>
+            <p><strong>Inline (padrão)</strong>: a, strong, em, img.</p>
+            <p><strong>Block (padrão)</strong>: div, p, h1...h6, ul, li.</p>
+        </section>
+
+        <section id="MPB">
+            <h2>Margin, Padding e Border</h2>
+            <p><strong>Margin</strong>: espaço por fora do elemento.</p>
+            <p><strong>Padding</strong>: espaço por dentro do elemento.</p>
+            <p><strong>Border</strong>: a borda do elemento.</p>
+
+            <h3>Shorthands</h3>
+            <ul>
+                <li>1 valor: aplica em todos os lados.</li>
+                <li>2 valores: primeiro em cima/baixo, segundo nos lados.</li>
+                <li>3 valores: cima, lados, baixo.</li>
+                <li>4 valores: cima, direita, baixo, esquerda.</li>
+            </ul>
+        </section>
+
+        <section id="boxsizing">
+            <h2>Box-sizing</h2>
+            <p>Com <strong>box-sizing: border-box</strong>, a largura e altura já consideram o padding e a border. 
+            Isso facilita muito para não ultrapassar o tamanho definido.</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
